@@ -1,0 +1,37 @@
+Morphe Desktop patch + Android SDK verification — 2026-12-29
+INFO: Morphe data root: <local> (JAR-adjacent)
+INFO: Merging split APK bundle...
+INFO: Extracting to: <local>
+INFO: Found modules: 5
+INFO: Sanitizing manifest ...
+INFO: Setting extractNativeLibs=false
+INFO: Writing apk ...
+INFO: Saved to: <local>
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.bailing.lark.roll.dev v2.2.1...
+INFO: Applying 1 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 14599 classes...
+INFO: Extracting raw resources on request
+INFO: Applied: Dicero Client Tweaks
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Changed 3 of 14599 classes to mutable
+INFO: Writing 3 new classes to new DEX files
+INFO: Processing 3 classes (single threaded mode)
+INFO: Wrote 1 dex files to <local>
+INFO: Stripped 3 modified and 0 removed classes from 1 original DEX files
+INFO: Verifying 4 DEX files with dexdump/d8
+INFO: Running cross-DEX class hierarchy verification on 4 files
+INFO: Verifying the original DEX files to find which problems are new
+INFO: Running cross-DEX class hierarchy verification on 3 files
+INFO: Ignored 20 class hierarchy issue(s) that the original app already has
+INFO: Carried the baseline profile over to 3 DEX files
+INFO: Verifying APK with Android SDK...
+INFO: Verifying APK
+WARN: SDK DEX Verification warning: apksigner failed on rebuilt.apk (exit code 1):
+ERROR: Missing META-INF/MANIFEST.MF
+INFO: Saved to <local>
+INFO: Patching took 15.9 seconds

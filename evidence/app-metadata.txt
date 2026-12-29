@@ -1,0 +1,19 @@
+Dicero 2.2.1 package metadata
+package: com.bailing.lark.roll.dev
+versionName: 2.2.1
+versionCode: 1796129291
+minSdk: 24
+targetSdk: 36
+ABI pulled: arm64-v8a
+base APK SHA-256: a9ddc0e7da063af4aefb21c0947c1b1bd1b8e6106f3b8a46aa78125b5d5c7e5e
+arm64 split SHA-256: 1c8d3416982e3976ebe0c106fce2b68dbc59e9c0498321e84067545232e4ad90
+en split SHA-256: befd0e9279378a884d5aa9b5ff575dc03ef2f96608f5d849231e7d6d8f3fdbdf
+fr split SHA-256: 0808d7d69b19e0dfd76848b7af7eb2ade165d08e5fae407f00c335d9c7b864b8
+xhdpi split SHA-256: 0cb4a0e1ea9f510f34b6792255bd8688e1742ae9626d00c687bb43f9d37307dc
+patch bundle SHA-256: 5ad13fc413e7df1ef7231c7a3511b62320cb4a98a3e9ac57f7db432136688a24
+main JSC modules: 2207
+main JSC decrypted bytes: 10352312
+live hot-update branch observed: v2.4.3 (short id 29f602bf)
+engine: Cocos Creator 3.8.8
+PairIP present: com.pairip.* + lib/arm64-v8a/libpairipcore.so
+device test: not performed (tablet left disconnected)

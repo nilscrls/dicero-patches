@@ -1,0 +1,22 @@
+# Local research workspace / game binaries (never publish these)
+work/
+*.apk
+*.apkm
+*.apks
+*.xapk
+*.apk.idsig
+*.bak
+*.prefs
+*.playerprefs.xml
+
+# Build caches
+.gradle/
+build/
+**/build/
+.kotlin/
+__pycache__/
+
+# IDE / OS
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+Gradle generatePatchesList — 2026-12-29
+> Task :patches:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :patches:compileKotlin UP-TO-DATE
+> Task :patches:compileJava NO-SOURCE
+> Task :patches:processResources NO-SOURCE
+> Task :patches:classes UP-TO-DATE
+> Task :patches:jar
+> Task :patches:javadoc NO-SOURCE
+> Task :patches:javadocJar
+> Task :patches:sourcesJar
+> Task :patches:assemble
+> Task :patches:desugarPatchesClasses
+> Task :patches:extractPatchesClasses UP-TO-DATE
+> Task :patches:checkAndroidApi
+> Task :patches:compileTestKotlin NO-SOURCE
+> Task :patches:compileTestJava NO-SOURCE
+> Task :patches:processTestResources NO-SOURCE
+> Task :patches:testClasses UP-TO-DATE
+> Task :patches:test NO-SOURCE
+> Task :patches:check
+> Task :patches:build
+> Task :patches:generatePatchesList
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+BUILD SUCCESSFUL in 1s
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html

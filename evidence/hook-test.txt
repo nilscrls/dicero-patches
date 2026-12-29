@@ -1,0 +1,19 @@
+Generated hook mock test
+========================
+
+Input: the hook asset extracted from an all-options patch test (unlockBattleSpeeds,
+disableVibration, disableAnalytics, showFps all true).
+Environment: Node.js with mocked SystemJS modules; no game process, engine, or device.
+Result:
+
+  hook test: OK
+
+Checks exercised:
+  - PrivilegeManager.isPrivilege(12) returns true;
+  - PrivilegeManager.getPrivilegeParamStr(12) chooses the highest mocked BattleSpeed value;
+  - GameFuncManager.checkIsSatifyUnlockGroup(speedGroup) returns true;
+  - GData.getVibrate() returns false after the patch;
+  - HabbyTrackerSDK / AppsFlyerMgr / FirebaseMgr / ThinkDataMgr send methods become no-ops;
+  - cc.debug.setDisplayStats is invoked with true.
+
+This is a JavaScript-logic test, not a device test.

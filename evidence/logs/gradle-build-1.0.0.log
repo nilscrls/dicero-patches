@@ -1,0 +1,14 @@
+Gradle buildAndroid — 2026-12-29
+> Task :patches:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :patches:processResources NO-SOURCE
+> Task :patches:compileKotlin
+> Task :patches:compileJava NO-SOURCE
+> Task :patches:classes UP-TO-DATE
+> Task :patches:jar
+> Task :patches:desugarPatchesClasses
+> Task :patches:extractPatchesClasses
+> Task :patches:checkAndroidApi
+> Task :patches:buildAndroid
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+BUILD SUCCESSFUL in 20s
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html
