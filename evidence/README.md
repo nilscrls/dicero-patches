@@ -9,6 +9,8 @@ metadata, build/patch logs, decompiled-method checks, and the JavaScript hook mo
 - [`patched-methods.md`](patched-methods.md) — decompiled method snippets showing the PairIP
   short-circuits and Java-bridge hook.
 - [`hook-test.txt`](hook-test.txt) — JavaScript hook mock-test result.
+- [`remote-source-verification.txt`](remote-source-verification.txt) — Morphe Desktop resolution of the
+  public remote source and release asset.
 - [`logs/gradle-build-1.0.0.log`](logs/gradle-build-1.0.0.log) — build task output.
 - [`logs/gradle-patchlist-1.0.0.log`](logs/gradle-patchlist-1.0.0.log) — patch-list generation.
 - [`logs/morphe-patch-1.0.0.log`](logs/morphe-patch-1.0.0.log) — patch application.

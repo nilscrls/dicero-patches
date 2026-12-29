@@ -1,0 +1,22 @@
+Morphe Desktop remote-source check
+=================================
+
+Command: morphe-desktop list-patches --patches=https://github.com/nilscrls/dicero-patches -o
+Date: 2026-12-29
+
+Output summary:
+  INFO: GitHub: fetching patches-bundle.json from
+        https://raw.githubusercontent.com/nilscrls/dicero-patches/main/patches-bundle.json
+  INFO: GitHub: bundle (main) -> v1.0.0 @
+        https://github.com/nilscrls/dicero-patches/releases/download/v1.0.0/patches-1.0.0.mpp
+  INFO: Latest stable via patches-bundle.json: v1.0.0
+  INFO: GitHub: downloading patches-1.0.0.mpp ... 23355 bytes
+  INFO: Resolved patches (v1.0.0) at <local cache>
+  Index: 0
+  Name: Dicero Client Tweaks
+  Enabled: true
+  Options: unlockBattleSpeeds (default true), disableVibration (false),
+           disableAnalytics (false), showFps (false)
+
+This confirms that the repository-root source metadata resolves the release asset and the patch.
+It does not install or run the patch.

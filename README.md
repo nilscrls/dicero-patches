@@ -153,6 +153,8 @@ token. They can contain live account credentials.
   (the only warning was the expected unsigned-APK signature warning).
 - Hook check: the generated hook was loaded in Node with mocked game modules; it patched the
   Battle Speed privilege, speed group, haptics, analytics wrappers, and FPS call as intended.
+- Remote-source check: Morphe Desktop fetched the public `patches-bundle.json`, resolved v1.0.0,
+  downloaded the release `.mpp`, and listed **Dicero Client Tweaks**.
 - No device/emulator test: the tablet was left disconnected.
 
 Verification notes are in [`evidence/`](evidence/README.md). The research map is in
